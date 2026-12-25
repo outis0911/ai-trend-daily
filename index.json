@@ -1,6 +1,10 @@
 {
-  "latest": "2026-12-25",
+  "latest": "2026-12-26",
   "reports": [
+    {
+      "date": "2026-12-26",
+      "file": "reports/ai-trend_2026-12-26.html"
+    },
     {
       "date": "2026-12-25",
       "file": "reports/ai-trend_2026-12-25.html"
